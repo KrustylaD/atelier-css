@@ -59,7 +59,6 @@ nav a:hover {
     opacity: 0.7;
 }
 
-/* Section Hero */
 .hero {
     background: linear-gradient(120deg, #1a8a9e 0%, #3b71c4 100%);
     padding: 90px 70px;
@@ -156,7 +155,6 @@ nav a:hover {
     font-size: 22px;
 }
 
-/* Section Ce que tu vas apprendre */
 .learning-section {
     padding: 70px 70px;
     background: #f5f7fa;
@@ -213,7 +211,6 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* Section Approche */
 .approach-section {
     padding: 70px 70px;
     background: #dbeafe;
@@ -273,7 +270,6 @@ nav a:hover {
     font-size: 22px;
 }
 
-/* Section Contact */
 .contact-section {
     padding: 70px 70px;
     background: #f5f7fa;
@@ -353,20 +349,6 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-/* Footer */
-footer {
-    background: #0a2533;
-    padding: 35px 70px;
-    text-align: center;
-}
-
-footer p {
-    color: white;
-    font-size: 13px;
-    margin-bottom: 8px;
-}
-
-/* Responsive */
 @media (max-width: 1024px) {
     .hero,
     .approach-section {
@@ -400,4 +382,5 @@ footer p {
     .hero-buttons {
         flex-direction: column;
     }
+
 }
